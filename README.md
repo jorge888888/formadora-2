@@ -2,7 +2,7 @@
 
 Aplicativo mobile desenvolvido com **Ionic Framework** + **Angular** como parte integrante das atividades do curso de Análise e Desenvolvimento de Sistemas. O projeto foca na criação de uma interface dinâmica para exibição de dados de identificação com recursos de personalização de cores.
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 * [Ionic Framework](https://ionicframework.com/) - Versão 7+
 * [Angular](https://angular.io/) - Framework Web
@@ -10,13 +10,13 @@ Aplicativo mobile desenvolvido com **Ionic Framework** + **Angular** como parte 
 * [SCSS](https://sass-lang.com/) - Estilização avançada
 * [Capacitor](https://capacitorjs.com/) - Integração nativa (Android/iOS)
 
-## 🛠️ Funcionalidades
+##  Funcionalidades
 
 - [x] Interface responsiva para cartões de identificação.
 - [x] Mudança dinâmica de cores de fundo e botões.
 - [x] Preparado para build nativo Android via Capacitor.
 
-## 📦 Como Executar o Projeto
+##  Como Executar o Projeto
 
 Antes de começar, você precisará ter o **Node.js** e o **Ionic CLI** instalados em sua máquina.
 
